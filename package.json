@@ -1,0 +1,40 @@
+{
+  "name": "zapier-agent",
+  "version": "1.0.0",
+  "description": "an alternative to the zapier agent we are paying almost 4k monthly for.",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/harshpandit-hoh/reverse-zapier.git"
+  },
+  "keywords": [
+    "zapier",
+    "zapier-agent",
+    "reverse-zapier"
+  ],
+  "author": "hash",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/harshpandit-hoh/reverse-zapier/issues"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@types/nodemailer": "^7.0.11",
+    "date-fns-tz": "^3.2.0",
+    "dotenv": "^17.3.1",
+    "mongoose": "^9.3.2",
+    "nodemailer": "^8.0.4"
+  },
+  "homepage": "https://github.com/harshpandit-hoh/reverse-zapier#readme",
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/morgan": "^1.9.10",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "morgan": "^1.10.1"
+  }
+}
