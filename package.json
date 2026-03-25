@@ -8,17 +8,17 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/harshpandit-hoh/reverse-zapier.git"
+    "url": "git+https://github.com/harshpandit-hoh/express-template.git"
   },
   "keywords": [
-    "zapier",
-    "zapier-agent",
+    "express",
+    "express-server",
     "reverse-zapier"
   ],
   "author": "hash",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/harshpandit-hoh/reverse-zapier/issues"
+    "url": "https://github.com/harshpandit-hoh/express-template.git/issues"
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",
@@ -28,7 +28,7 @@
     "mongoose": "^9.3.2",
     "nodemailer": "^8.0.4"
   },
-  "homepage": "https://github.com/harshpandit-hoh/reverse-zapier#readme",
+  "homepage": "htps://github.com/harshpandit-hoh/express-template.git#readme",
   "devDependencies": {
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
